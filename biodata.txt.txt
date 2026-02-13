@@ -1,2 +1,3 @@
 nama : elvira
-kelas : X PPLG3
+kelas : X PPLG 3
+Jenis : perempuan
